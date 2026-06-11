@@ -1,0 +1,26 @@
+h1{
+    text-align: center;
+}
+p{
+    text-align: center;
+}
+#parent{
+    display: flex;
+    justify-content: space-evenly;
+}
+#parent1{
+    display: flex;
+    justify-content: space-evenly;
+}
+.img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px black solid;
+}
+.imgs{
+    width: 150px;
+    height: 150px;
+    overflow: hidden;
+}
